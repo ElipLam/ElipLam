@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=eliplam&show_icons=true&title_color=FFD43B&text_color=306998&icon_color=ff7372&bg_color=ffffff00&hide_border=true" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img align="center" src="https://github-stats-extended.vercel.app/api?username=eliplam&show_icons=true&title_color=FFD43B&text_color=306998&icon_color=ff7372&bg_color=ffffff00&hide_border=true" />
 </a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eliplam&layout=compact&title_color=FFD43B&langs_count=6&hide=java,css,php,html&bg_color=ffffff00&hide_border=true" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=eliplam&layout=compact&title_color=FFD43B&langs_count=6&hide=java,css,php,html&bg_color=ffffff00&hide_border=true" />
 </a>
 
 
